@@ -1,76 +1,48 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GAMEZONE - Oyun Dünyası</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GAMEZONE - Oyun Dünyası</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <header class="site-header">
+    <a class="logo" href="index.html">GAME<span>ZONE</span></a>
+    <nav>
+      <a href="#anasayfa">Ana Sayfa</a>
+      <a href="#oyunlar">Oyunlar</a>
+      <a href="#hakkimizda">Hakkımızda</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <a class="admin-link" href="admin.html">Yönetim Paneli ↗</a>
+  </header>
 
-    <header>
-        <h1>GAMEZONE</h1>
-
-        <nav>
-            <a href="#">Ana Sayfa</a>
-            <a href="#oyunlar">Oyunlar</a>
-            <a href="#hakkimizda">Hakkımızda</a>
-            <a href="#iletisim">İletişim</a>
-        </nav>
-    </header>
-
-    <section class="hero">
-        <h2>Oyun Dünyasına Hoş Geldin!</h2>
-        <p>En sevdiğin oyunları keşfet, yeni maceralara katıl.</p>
-        <a href="#oyunlar" class="buton">Oyunları Keşfet</a>
+  <main>
+    <section class="hero" id="anasayfa">
+      <div class="hero-content">
+        <span class="eyebrow">OYUNUN MERKEZİ</span>
+        <h1>Oyun dünyasını<br><span>keşfetmeye başla.</span></h1>
+        <p>Sevdiğin oyunları keşfet, yeni maceralara göz at ve sıradaki favorini bul.</p>
+        <a href="#oyunlar" class="primary-button">Oyunları Keşfet <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="hero-symbol">GZ</div><div class="hero-caption">PLAY YOUR<br>OWN STORY</div></div>
     </section>
 
-    <section id="oyunlar" class="oyunlar">
-        <h2>Popüler Oyunlar</h2>
-
-        <div class="oyun-listesi">
-
-            <div class="oyun-karti">
-                <img src="https://placehold.co/400x220/202040/ffffff?text=GTA+V" alt="GTA 5">
-                <h3>GTA V</h3>
-                <p>Açık dünya ve aksiyon dolu bir macera.</p>
-                <button onclick="oyunBilgi('GTA V')">Detayları Gör</button>
-            </div>
-
-            <div class="oyun-karti">
-                <img src="https://placehold.co/400x220/202040/ffffff?text=Valorant" alt="Valorant">
-                <h3>Valorant</h3>
-                <p>Strateji ve rekabet dolu bir FPS oyunu.</p>
-                <button onclick="oyunBilgi('Valorant')">Detayları Gör</button>
-            </div>
-
-            <div class="oyun-karti">
-                <img src="https://placehold.co/400x220/202040/ffffff?text=Forza+Horizon+5" alt="Forza Horizon 5">
-                <h3>Forza Horizon 5</h3>
-                <p>Hız ve özgürlüğü bir arada yaşa.</p>
-                <button onclick="oyunBilgi('Forza Horizon 5')">Detayları Gör</button>
-            </div>
-
-        </div>
+    <section class="games-section" id="oyunlar">
+      <div class="section-heading">
+        <div><span class="eyebrow">KOLEKSİYONUMUZ</span><h2>Popüler Oyunlar</h2><p>GAMEZONE kataloğundaki oyunları keşfet.</p></div>
+        <span class="game-count" id="gameCount">0 OYUN</span>
+      </div>
+      <div class="game-grid" id="gameList"></div>
+      <p class="empty-state" id="emptyState" hidden>Henüz oyun eklenmemiş. Yönetim panelinden yeni oyun ekleyebilirsin.</p>
     </section>
 
-    <section id="hakkimizda">
-        <h2>Hakkımızda</h2>
-        <p>GAMEZONE, oyun severler için hazırlanmış bir oyun tanıtım platformudur.</p>
-    </section>
-
-    <section id="iletisim">
-        <h2>İletişim</h2>
-        <p>Bize ulaşmak için: batuhancaliskan014@gmail.com</p>
-    </section>
-
-    <footer>
-        <p>© 2026 GAMEZONE - Tüm Hakları Saklıdır.</p>
-    </footer>
-
-    <script src="script.js"></script>
-
+    <section class="about-section" id="hakkimizda"><span class="eyebrow">BİZ KİMİZ?</span><h2>Her oyuncu için<br><span>yeni bir keşif.</span></h2><p>GAMEZONE, oyun dünyasındaki farklı türleri bir araya getiren bir oyun tanıtım platformudur. Kataloğumuzu yönetim panelimizden sürekli güncelliyoruz.</p></section>
+    <section class="contact-section" id="iletisim"><div><span class="eyebrow">BİZE ULAŞ</span><h2>Bir önerin mi var?</h2></div><p>Oyun önerilerini ve görüşlerini bizimle paylaşabilirsin.<br>batuhancaliskan014@gmail.com</p></section>
+  </main>
+  <footer><a class="logo" href="index.html">GAME<span>ZONE</span></a><p>© 2026 GAMEZONE — Tüm hakları saklıdır.</p><a href="admin.html">Yönetim Paneli</a></footer>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
