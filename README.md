@@ -40,6 +40,13 @@ GAMEZONE, oyun severler için hazırlanmış modern ve şık tasarıma sahip bir
 Bu proje, HTML, CSS ve JavaScript kullanarak temel web geliştirme becerilerini öğrenmek ve uygulamak amacıyla hazırlanmıştır.
 
 ---
+## Projede sıradaki hedef
+- Ortak veritabanı
+   Bilgisayarda eklenen oyun telefonda da görünecek.
+- Ekleme, düzenleme ve silme tüm cihazlara yansıyacak.
+- Firebase bağlantısı kurulacak.
+- Yönetim paneline güvenli giriş eklenecek.
+- Mevcut mor-siyah tasarımımız korunacak.
 
 **Geliştirici:** [Batuhan Çalışkan]
 
